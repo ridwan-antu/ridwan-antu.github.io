@@ -345,9 +345,29 @@ p, .entry li, .media-card li, .card li {
   -webkit-hyphens: auto;
   hyphens: auto;
 }
+/* Phones: narrow columns leave wide gaps when justified, so align left there */
+@media (max-width: 640px) {
+  p, .entry li, .media-card li, .card li { text-align: left; -webkit-hyphens: manual; hyphens: manual; }
+}
 .eyebrow, .date, .tagline, .footer-loc, .copyright, .placeholder,
 .tags li, .nav-links li, .social li, .contact-item, .pub-meta, .card-badge, .status {
   text-align: left;
   -webkit-hyphens: manual;
   hyphens: manual;
+}
+
+/* ---------- Polish ---------- */
+.card { transition: border-color .15s ease; }
+.card:hover { border-color: var(--border-2); }
+
+/* A lone last card in a two-column grid spans the full row: image left, text right */
+@media (min-width: 761px) {
+  .grid-2 > .media-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1; flex-direction: row;
+  }
+  .grid-2 > .media-card:last-child:nth-child(odd) .media {
+    flex: 0 0 calc(50% - 10px); border-bottom: 0; border-right: 1px solid var(--border);
+  }
+  .grid-2 > .media-card:last-child:nth-child(odd) .body { justify-content: center; padding: 28px 32px; }
+  .grid-2 > .media-card:last-child:nth-child(odd) .card-foot { margin-top: 0; }
 }

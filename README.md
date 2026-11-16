@@ -10,6 +10,8 @@ experience.html     Professional + Leadership and activities
 publications.html   Publications (IEEE style)
 contact.html        Email and links
 404.html            Not-found page (GitHub Pages uses it automatically)
+sitemap.xml         Page list for search engines
+robots.txt          Points search engines to the sitemap
 .nojekyll           Tells GitHub Pages to serve files as they are
 assets/css/style.css
 assets/js/main.js   Mobile menu only
@@ -42,7 +44,7 @@ To update the site later, edit the files and upload or push them again. The site
 
 ## Editing tips
 
-- Every unfinished item is marked `PLACEHOLDER`. Search all files for that word.
+- Unfinished links (RAAICON DOI, ROS 2 code link, Google Scholar) are hidden inside HTML comments marked `TODO` or `PLACEHOLDER`. Search for those words, fill in the URL and remove the `<!--` / `-->` around the link.
 - Social links: LinkedIn and GitHub are live in every footer and on Contact. Google Scholar is commented out in each footer and is a placeholder row on Contact; add the URL and remove the `<!--` / `-->` lines when ready.
 - New photos: crop them to **4:3** (for example 960 × 720 px), save as JPG at about 75–80% quality (under ~150 KB), put them in `assets/img/`, and replace the placeholder `<div class="media-placeholder">…</div>` with
   `<img src="assets/img/NAME.jpg" alt="Describe the photo" width="960" height="720" loading="lazy">`.
