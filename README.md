@@ -50,3 +50,13 @@ To update the site later, edit the files and upload or push them again. The site
   `<img src="assets/img/NAME.jpg" alt="Describe the photo" width="960" height="720" loading="lazy">`.
 - Colours (gunmetal and instrument-teal theme) live at the top of `assets/css/style.css` (`:root`). Change them there and every page updates.
 - Each page already has a canonical link and `og:url` pointing to `https://ridwan-antu.github.io/`. If you use a different repository name or a custom domain, update them.
+
+## Visitor stats
+
+The site uses GoatCounter, a cookieless analytics service. Visitors see nothing, and no cookie banner is needed.
+
+- Dashboard (private): https://ridwan-antu.goatcounter.com
+- The script is stored in the site itself, at `assets/js/count.js`, and is loaded by one line just above `</body>` on every page. To turn tracking off, delete that line.
+- Clicks on **Download CV** are counted as the event `cv-download`.
+- To stop counting your own visits in a browser, open `https://ridwan-antu.github.io/#toggle-goatcounter` once in that browser (repeat on each device). Opening it again turns counting back on.
+- Tagged links for outreach: `https://ridwan-antu.github.io/?ref=purdue-ganie` shows up under Campaigns and Referrers.
